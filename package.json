@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-love-bot",
+  "version": "1.0.0",
+  "description": "Sends a daily 'I love you' to your wife on WhatsApp at 10am",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node setup.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "node-cron": "^3.0.3",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.23.0"
+  },
+  "allowScripts": {
+    "puppeteer@24.38.0": true,
+    "@whiskeysockets/baileys@7.0.0-rc13": true,
+    "protobufjs@7.6.4": true
+  }
+}
