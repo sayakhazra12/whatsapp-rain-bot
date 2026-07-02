@@ -5,7 +5,7 @@ const { Boom } = require("@hapi/boom");
 const https = require("https");
 
 // Your phone number to receive rain alerts
-const PHONE = "31630055742";
+const PHONE = "31613075251";
 const AUTH_FOLDER = ".wwebjs_auth";
 
 // Location: 2907KD, Netherlands (Capelle aan den IJssel)
